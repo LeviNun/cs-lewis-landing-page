@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore as Obras Completas e o legado apologético, literário e espiritual de C.S. Lewis. Uma imersão estética inspirada nas edições especiais de luxo do autor.">
+    <meta name="keywords"
+        content="C.S. Lewis, Obras Completas, Cristianismo Puro e Simples, As Crônicas de Nárnia, Apologética Cristã, Edições Especiais, Thomas Nelson">
+    <meta name="author" content="C.S. Lewis Coleção">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="C.S. Lewis | Coleção Completa &amp; Legado Filosófico">
+    <meta property="og:description"
+        content="Mergulhe no universo literário de um dos maiores intelectuais cristãos. Edições especiais e sabedoria atemporal.">
+    <meta property="og:image" content="assets/books-moodboard-1.jpg">
+
+    <title>C.S. Lewis | Coleção Obras Completas</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- DEFINIÇÃO DE ORNAMENTOS SVG REUTILIZÁVEIS (SPRITES) -->
+    <svg style="display: none;">
+        <defs>
+            <!-- Gradiente Ouro Foil Metálico -->
+            <linearGradient id="gold-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#A17F38" />
+                <stop offset="30%" stop-color="#E3C586" />
+                <stop offset="50%" stop-color="#B8964E" />
+                <stop offset="75%" stop-color="#F0D69A" />
+                <stop offset="100%" stop-color="#91702C" />
+            </linearGradient>
+
+            <!-- Gradiente Prata Foil Metálico -->
+            <linearGradient id="silver-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#8A95A5" />
+                <stop offset="25%" stop-color="#CFD6DF" />
+                <stop offset="50%" stop-color="#A3B1C6" />
+                <stop offset="75%" stop-color="#EAF0F8" />
+                <stop offset="100%" stop-color="#768396" />
+            </linearGradient>
+
+            <!-- Cantoneira Barroca / Floral (Esquerda Superior) -->
+            <g id="corner-flourish">
+                <path
+                    d="M 0,0 C 15,3 25,8 35,18 C 30,12 22,10 15,10 C 20,20 25,30 25,45 C 18,35 12,22 10,15 C 10,22 12,30 18,35 C 8,25 3,15 0,0 Z"
+                    fill="currentColor" />
+                <path d="M 0,15 C 5,18 8,22 10,30 C 7,25 3,22 0,20 C 2,24 5,28 8,35 C 4,30 2,25 0,22 Z"
+                    fill="currentColor" />
+                <path d="M 15,0 C 18,5 22,8 30,10 C 25,7 22,3 20,0 C 24,2 28,5 35,8 C 30,4 25,2 22,0 Z"
+                    fill="currentColor" />
+                <circle cx="5" cy="5" r="1.5" fill="currentColor" />
+                <circle cx="28" cy="28" r="1" fill="currentColor" />
+            </g>
+
+            <!-- Divisor Barroco Simétrico Central -->
+            <g id="center-divider-flourish">
+                <path
+                    d="M -150,0 L -20,0 C -25,-5 -35,-8 -45,-8 C -30,-8 -18,-3 -10,0 C -18,3 -30,8 -45,8 C -35,8 -25,5 -20,0 Z"
+                    fill="currentColor" />
+                <path d="M 150,0 L 20,0 C 25,-5 35,-8 45,-8 C 30,-8 18,-3 10,0 C 18,3 30,8 45,8 C 35,8 25,5 20,0 Z"
+                    fill="currentColor" />
+                <!-- Cruz Central Filigranada -->
+                <g transform="translate(0, 0)">
+                    <line x1="0" y1="-14" x2="0" y2="14" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" />
+                    <line x1="-8" y1="-5" x2="8" y2="-5" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" />
+                    <circle cx="0" cy="-5" r="2" fill="currentColor" />
+                    <path d="M -4,-18 L 4,-18" stroke="currentColor" stroke-width="0.75" />
+                    <!-- Arabescos ao redor da cruz -->
+                    <path d="M -8,2 C -5,5 -2,5 0,2 C 2,5 5,5 8,2" fill="none" stroke="currentColor"
+                        stroke-width="0.8" />
+                    <path d="M -8,-12 C -5,-15 -2,-15 0,-12 C 2,-15 5,-15 8,-12" fill="none" stroke="currentColor"
+                        stroke-width="0.8" />
+                </g>
+            </g>
+        </defs>
+    </svg>
+
+    <!-- SEÇÃO 0: NAVEGAÇÃO & CABEÇALHO -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#inicio" class="logo" id="logo">
+                <span class="logo-serif">C. S. LEWIS</span>
+                <span class="logo-separator">|</span>
+                <span class="logo-sans">COLEÇÃO</span>
+            </a>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Abrir menu de navegação"
+                aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#categorias" class="nav-link">Gêneros</a></li>
+                    <li><a href="#o-autor" class="nav-link">O Autor</a></li>
+                    <li><a href="#livros" class="nav-link">As Capas</a></li>
+                    <li><a href="#galeria" class="nav-link">Galeria</a></li>
+                    <li><a href="#citacoes" class="nav-link">Citações</a></li>
+                    <li><a href="#impacto" class="nav-link">Legado</a></li>
+                    <li><a href="#depoimentos" class="nav-link">Recepção</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema de cores"
+                    title="Alternar tema de cores">
+                    <!-- Sun Icon (SVG) -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon (SVG) -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <a href="#livros" class="cta-header-btn">Ver Coleção</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- SEÇÃO 1: HERO PRINCIPAL -->
+        <section id="inicio" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content reveal-on-scroll">
+                    <span class="hero-callout">Edições Especiais de Luxo</span>
+                    <h1 class="hero-title">O Legado de C.S. Lewis</h1>
+                    <p class="hero-subtitle">Uma fusão atemporal entre arte clássica, racionalidade e imaginação
+                        literária.</p>
+                    <p class="hero-description">Inspirado nos volumes encadernados e ornamentados com entalhes
+                        vitorianos da coleção, esta landing page homenageia a mente brilhante de C. S. Lewis. Redescubra
+                        o apologeta, filósofo e ficcionista cuja literatura une a profundidade espiritual e a
+                        sensibilidade da alma humana.</p>
+                    <div class="hero-actions">
+                        <a href="#livros" class="btn btn-primary">EXPLORAR AS CAPAS</a>
+                        <a href="#o-autor" class="btn btn-secondary">O AUTOR &amp; IDEIAS</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal-on-scroll">
+                    <!-- Stylized Portrait Frame wrapping Lewis Photograph -->
+                    <div class="portrait-frame-wrapper">
+                        <!-- Victorian Corner Ornaments (HTML styled corners with SVG sprite) -->
+                        <div class="frame-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="frame-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="frame-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="frame-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <!-- Portrait Image of C.S. Lewis -->
+                        <div class="portrait-image-container">
+                            <img src="assets/lewis-portrait.jpg" alt="Retrato clássico em preto e branco de C. S. Lewis"
+                                class="portrait-img">
+                            <div class="overlay-glow"></div>
+                        </div>
+
+                        <div class="portrait-caption">
+                            <span class="caption-author">Clive Staples Lewis</span>
+                            <span class="caption-years">1898 – 1963</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Section Divider (Baroque Flourish) -->
+            <div class="section-divider">
+                <svg width="300" height="40" viewBox="-150 -20 300 40" class="divider-flourish-svg">
+                    <use href="#center-divider-flourish" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: CATEGORIAS EM DESTAQUE (Estilo Capas) -->
+        <section id="categorias" class="categories-section">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-label">Universo Temático</span>
+                    <h2 class="section-title">Gêneros e Obras</h2>
+                    <p class="section-subtitle">Explorações intelectuais revestidas por arabescos florais e cores
+                        vibrantes que personificam cada tema literário.</p>
+                </div>
+
+                <div class="categories-grid">
+                    <!-- Card 1: Narnia (Teal/Oliva Cover Style) -->
+                    <div class="category-card cover-style teal-cover reveal-on-scroll">
+                        <!-- Corner Decorations -->
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="card-content">
+                            <div class="category-icon">
+                                <!-- Crown SVG -->
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.2">
+                                    <path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7z" stroke-linejoin="round"></path>
+                                    <path d="M3 20h18"></path>
+                                    <circle cx="12" cy="11" r="1" fill="currentColor"></circle>
+                                </svg>
+                            </div>
+                            <span class="cover-author">C. S. LEWIS</span>
+                            <h3 class="category-title">As Crônicas de Nárnia</h3>
+                            <p class="category-short-desc">Sete volumes de alta fantasia repletos de simbolismo cristão
+                                e imaginário medieval.</p>
+                            <p class="category-full-desc">Onde o leitor é guiado por terras congeladas, leões nobres e
+                                batalhas redentoras. Uma joia da fantasia literária que diverte crianças ao mesmo tempo
+                                em que desperta adultos para mistérios espirituais profundos.</p>
+                            <a href="#livros" class="category-cta">Descobrir Capa <span class="arrow">&rarr;</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Theological (Cobalt Blue Cover Style) -->
+                    <div class="category-card cover-style cobalt-cover reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="card-content">
+                            <div class="category-icon">
+                                <!-- Classical Cross SVG -->
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.2">
+                                    <line x1="12" y1="2" x2="12" y2="22"></line>
+                                    <line x1="6" y1="8" x2="18" y2="8"></line>
+                                    <circle cx="12" cy="8" r="1.5" fill="currentColor"></circle>
+                                </svg>
+                            </div>
+                            <span class="cover-author">C. S. LEWIS</span>
+                            <h3 class="category-title">Obras Teológicas</h3>
+                            <p class="category-short-desc">Investigações profundas sobre os dogmas da fé, a natureza do
+                                amor divino e o enigma da dor.</p>
+                            <p class="category-full-desc">Livros conceituados como "O Problema do Sofrimento" e "Os
+                                Quatro Amores", onde a fé não recua diante das indagações mais duras e profundas da
+                                nossa vivência humana e existencial.</p>
+                            <a href="#livros" class="category-cta">Descobrir Capa <span class="arrow">&rarr;</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Apologetics (Terracotta Cover Style) -->
+                    <div class="category-card cover-style terracotta-cover reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="card-content">
+                            <div class="category-icon">
+                                <!-- Sacred Flame SVG -->
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.2">
+                                    <path d="M12 2c0 0-4 4.5-4 8.5s3.5 6.5 4 6.5 4-2.5 4-6.5S12 2 12 2z"
+                                        stroke-linejoin="round"></path>
+                                    <path d="M12 17c-2.2 0-4 1.8-4 4h8c0-2.2-1.8-4-4-4z"></path>
+                                </svg>
+                            </div>
+                            <span class="cover-author">C. S. LEWIS</span>
+                            <h3 class="category-title">Apologética &amp; Ensaios</h3>
+                            <p class="category-short-desc">Uma defesa racional, articulada e eloquente da doutrina
+                                cristã direcionada ao homem moderno.</p>
+                            <p class="category-full-desc">Clássicos absolutos como "Cristianismo Puro e Simples" e "A
+                                Abolição do Homem". Raciocínios lógicos afiados que desarmam objeções céticas sem perder
+                                a elegância intelectual e a empatia.</p>
+                            <a href="#livros" class="category-cta">Descobrir Capa <span class="arrow">&rarr;</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Fiction (Charcoal / Gold Cover Style) -->
+                    <div class="category-card cover-style charcoal-cover reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="card-content">
+                            <div class="category-icon">
+                                <!-- Feather Pen & Open Book SVG -->
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.2">
+                                    <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z" stroke-linejoin="round">
+                                    </path>
+                                    <line x1="16" y1="8" x2="2" y2="22" stroke-linecap="round"></line>
+                                </svg>
+                            </div>
+                            <span class="cover-author">C. S. LEWIS</span>
+                            <h3 class="category-title">Ficção &amp; Alegoria</h3>
+                            <p class="category-short-desc">Fábulas brilhantes que utilizam a imaginação e a ironia para
+                                desvelar a verdade da alma.</p>
+                            <p class="category-full-desc">Obras primas da sátira e alegoria como "Cartas de um Diabo a
+                                seu Aprendiz" e "O Grande Divórcio", que transformam dilemas cotidianos em panoramas
+                                cósmicos e eternos.</p>
+                            <a href="#livros" class="category-cta">Descobrir Capa <span class="arrow">&rarr;</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Section Divider -->
+            <div class="section-divider">
+                <svg width="300" height="40" viewBox="-150 -20 300 40" class="divider-flourish-svg">
+                    <use href="#center-divider-flourish" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: APRESENTAÇÃO DO AUTOR -->
+        <section id="o-autor" class="author-section">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-label">A Trajetória</span>
+                    <h2 class="section-title">O Homem por Trás das Capas</h2>
+                    <p class="section-subtitle">Da racionalidade ateia acadêmica em Oxford ao desabrochar da fé lírica
+                        medieval.</p>
+                </div>
+
+                <!-- Mirror Layout Block 1: Bio -->
+                <div class="mirror-row reveal-on-scroll">
+                    <div class="mirror-text">
+                        <h3 class="mirror-title">Oxford, os Inklings e a Busca pela Verdade</h3>
+                        <p class="mirror-paragraph">Clive Staples Lewis (1898-1963), carinhosamente conhecido como
+                            "Jack", dedicou grande parte de sua vida docente aos históricos corredores de pedra de
+                            Oxford (Magdalen College) e Cambridge. Sua residência em Oxford, <strong>The Kilns</strong>,
+                            serviu como refúgio criativo onde suas maiores ideias floresceram. A especialidade de Lewis
+                            em literatura medieval e renascentista forneceu a base para que ele tecesse as densas
+                            alegorias e a imaginação vívida de suas obras.</p>
+                        <p class="mirror-paragraph">Sua famosa jornada intelectual do ateísmo relutante para a fé cristã
+                            foi profundamente influenciada por longos debates noturnos regados a café e fumaça de
+                            cachimbo no tradicional pub <strong>The Eagle and Child</strong>, em Oxford. Ali, ao lado de
+                            seu amigo íntimo J.R.R. Tolkien e dos demais membros do círculo literário <strong>The
+                                Inklings</strong>, Lewis redescobriu a verdade emoldurada pelo mito — uma fusão de rigor
+                            acadêmico e deleite espiritual que estas edições físicas homenageiam.</p>
+                        <div class="mirror-actions">
+                            <a href="#livros" class="btn btn-primary">Ver Coleção</a>
+                        </div>
+                    </div>
+                    <div class="mirror-visual">
+                        <!-- Stylized Framed Moodboard Showcase -->
+                        <div class="moodboard-frame">
+                            <div class="frame-corner top-left"><svg>
+                                    <use href="#corner-flourish" />
+                                </svg></div>
+                            <div class="frame-corner top-right"><svg>
+                                    <use href="#corner-flourish" />
+                                </svg></div>
+                            <div class="frame-corner bottom-left"><svg>
+                                    <use href="#corner-flourish" />
+                                </svg></div>
+                            <div class="frame-corner bottom-right"><svg>
+                                    <use href="#corner-flourish" />
+                                </svg></div>
+
+                            <img src="assets/books-moodboard-1.jpg" alt="Estética de capas de luxo de C. S. Lewis"
+                                class="moodboard-img">
+                            <div class="moodboard-glow"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mirror Layout Block 2: Philosophy -->
+                <div class="mirror-row mirror-reversed reveal-on-scroll">
+                    <div class="mirror-text">
+                        <h3 class="mirror-title">A Razão unida à Imaginação</h3>
+                        <p class="mirror-paragraph">Lewis afirmava que a imaginação é o órgão do significado, enquanto a
+                            razão é o órgão da verdade. Para ele, as verdades mais abstratas da teologia precisavam ser
+                            vestidas com as cores vivas do mito para que penetrassem de fato no coração humano.</p>
+                        <p class="mirror-paragraph">Ao emoldurar seus ensaios morais com ilustrações simbólicas
+                            exuberantes, Lewis defendia que a beleza e a lei moral universal (o *Tao*) andam juntas.
+                            Suas palavras e raciocínios lógicos afiados continuam confortando corações e desarmando as
+                            mentes mais céticas de nossa época.</p>
+                        <div class="mirror-actions">
+                            <a href="#citacoes" class="btn btn-secondary">Ler Citações</a>
+                        </div>
+                    </div>
+                    <div class="mirror-visual">
+                        <div class="moodboard-frame">
+                            <div class="frame-corner top-left"><svg>
+                                    <use href="#corner-flourish" />
+                                </svg></div>
+                            <div class="frame-corner top-right"><svg>
+                                    <use href="#corner-flourish" />
+                                </svg></div>
+                            <div class="frame-corner bottom-left"><svg>
+                                    <use href="#corner-flourish" />
+                                </svg></div>
+                            <div class="frame-corner bottom-right"><svg>
+                                    <use href="#corner-flourish" />
+                                </svg></div>
+
+                            <img src="assets/books-moodboard-3.jpg"
+                                alt="Coleção de livros especiais de C. S. Lewis dispostos em leque"
+                                class="moodboard-img">
+                            <div class="moodboard-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Section Divider -->
+            <div class="section-divider">
+                <svg width="300" height="40" viewBox="-150 -20 300 40" class="divider-flourish-svg">
+                    <use href="#center-divider-flourish" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: CARROSSEL DE OBRAS (Estilo Capas Thomas Nelson) -->
+        <section id="livros" class="carousel-section">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-label">Edição Thomas Nelson</span>
+                    <h2 class="section-title">Vitrine de Obras Celebradas</h2>
+                    <p class="section-subtitle">Passe o mouse ou deslize para ver as sinopses de cada obra emoldurada na
+                        sua identidade visual física real.</p>
+                </div>
+
+                <!-- Carousel Component -->
+                <div class="carousel-container reveal-on-scroll">
+
+                    <button class="carousel-nav-btn prev-btn" id="carousel-prev" aria-label="Capa anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <div class="carousel-track-wrapper" id="carousel-wrapper">
+                        <div class="carousel-track" id="carousel-track">
+
+                            <!-- Book Card 2: Cristianismo Puro e Simples (Teal Suave) -->
+                            <article class="carousel-item">
+                                <div class="book-card-cover cristianismo-card">
+                                    <div class="card-corner top-left"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner top-right"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner bottom-left"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner bottom-right"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+
+                                    <img src="assets/capa-cristianismo.jpg"
+                                        alt="Capa real de Cristianismo Puro e Simples" class="real-cover-img"
+                                        loading="lazy">
+
+                                    <div class="cover-synopsis-overlay">
+                                        <span class="synopsis-genre">APOLOGÉTICA</span>
+                                        <span class="synopsis-year">1952</span>
+                                        <p class="synopsis-text">Adaptação de suas célebres palestras de rádio da BBC
+                                            proferidas sob as bombas da Segunda Guerra, contendo uma brilhante defesa
+                                            filosófica e racional dos dogmas cristãos.</p>
+                                        <a href="#contato" class="synopsis-cta-btn">Saber Mais</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Book Card 3: Cartas de um Diabo (Black/Gold) -->
+                            <article class="carousel-item">
+                                <div class="book-card-cover cartas-card">
+                                    <div class="card-corner top-left"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner top-right"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner bottom-left"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner bottom-right"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+
+                                    <img src="assets/capa-cartas.jpg"
+                                        alt="Capa real de Cartas de um Diabo a seu Aprendiz" class="real-cover-img"
+                                        loading="lazy">
+
+                                    <div class="cover-synopsis-overlay">
+                                        <span class="synopsis-genre">SÁTIRA &amp; FICÇÃO</span>
+                                        <span class="synopsis-year">1942</span>
+                                        <p class="synopsis-text">Uma inteligente e satírica troca de correspondências
+                                            infernais entre um demônio conselheiro sênior e seu jovem sobrinho
+                                            encarregado de desviar uma alma terrena.</p>
+                                        <a href="#contato" class="synopsis-cta-btn">Saber Mais</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Book Card 4: Os Quatro Amores (Terracotta/Orange) -->
+                            <article class="carousel-item">
+                                <div class="book-card-cover amores-card">
+                                    <div class="card-corner top-left"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner top-right"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner bottom-left"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner bottom-right"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+
+                                    <img src="assets/capa-amores.jpg" alt="Capa real de Os Quatro Amores"
+                                        class="real-cover-img" loading="lazy">
+
+                                    <div class="cover-synopsis-overlay">
+                                        <span class="synopsis-genre">TEOLOGIA / FILOSOFIA</span>
+                                        <span class="synopsis-year">1960</span>
+                                        <p class="synopsis-text">Uma profunda investigação sobre a essência dos
+                                            sentimentos humanos, distinguindo as quatro afeições: Afeição, Amizade, Eros
+                                            e a Caridade divina.</p>
+                                        <a href="#contato" class="synopsis-cta-btn">Saber Mais</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Book Card 5: O Peso da Glória (Bordô/Vinho) -->
+                            <article class="carousel-item">
+                                <div class="book-card-cover gloria-card">
+                                    <div class="card-corner top-left"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner top-right"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner bottom-left"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner bottom-right"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+
+                                    <img src="assets/capa-gloria.jpg" alt="Capa real de O Peso da Glória"
+                                        class="real-cover-img" loading="lazy">
+
+                                    <div class="cover-synopsis-overlay">
+                                        <span class="synopsis-genre">SERMÕES &amp; ENSAIOS</span>
+                                        <span class="synopsis-year">1941</span>
+                                        <p class="synopsis-text">Uma coletânea de nove sermões repletos de percepções
+                                            marcantes sobre a glória humana eterna e o valor imensurável de cada
+                                            indivíduo.</p>
+                                        <a href="#contato" class="synopsis-cta-btn">Saber Mais</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- Book Card 6: A Abolição do Homem (Creme/Marrom) -->
+                            <article class="carousel-item">
+                                <div class="book-card-cover abolicao-card">
+                                    <div class="card-corner top-left"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner top-right"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner bottom-left"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+                                    <div class="card-corner bottom-right"><svg>
+                                            <use href="#corner-flourish" />
+                                        </svg></div>
+
+                                    <img src="assets/capa-abolicao.jpg" alt="Capa real de A Abolição do Homem"
+                                        class="real-cover-img" loading="lazy">
+
+                                    <div class="cover-synopsis-overlay">
+                                        <span class="synopsis-genre">FILOSOFIA / ÉTICA</span>
+                                        <span class="synopsis-year">1943</span>
+                                        <p class="synopsis-text">Uma defesa vigorosa do valor da moralidade universal (o
+                                            Tao) e um sério alerta contra o subjetivismo ético que ameaça arruinar a
+                                            própria humanidade.</p>
+                                        <a href="#contato" class="synopsis-cta-btn">Saber Mais</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+                    </div>
+
+                    <button class="carousel-nav-btn next-btn" id="carousel-next" aria-label="Próxima capa">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <!-- Indicators -->
+                    <div class="carousel-dots" id="carousel-dots"></div>
+                </div>
+            </div>
+            <!-- Section Divider -->
+            <div class="section-divider">
+                <svg width="300" height="40" viewBox="-150 -20 300 40" class="divider-flourish-svg">
+                    <use href="#center-divider-flourish" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: GALERIA DO COLECIONADOR -->
+        <section id="galeria" class="gallery-section">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-label">Registro Real</span>
+                    <h2 class="section-title">Galeria do Colecionador</h2>
+                    <p class="section-subtitle">Obras de arte físicas capturadas em seu ambiente de estudo. Clique nas
+                        imagens para ampliar e contemplar os detalhes dourados e a textura de luxo.</p>
+                </div>
+
+                <div class="gallery-grid reveal-on-scroll">
+                    <!-- Polaroid 1 -->
+                    <div class="polaroid-card" data-img="assets/books-moodboard-1.jpg"
+                        data-caption="A Coleção de Luxo: Encadernações em tecido com detalhes em hot stamping dourado e prateado.">
+                        <div class="polaroid-img-wrapper">
+                            <img src="assets/books-moodboard-1.jpg"
+                                alt="Volumes de C.S. Lewis dispostos em estante clássica" class="polaroid-img">
+                        </div>
+                        <span class="polaroid-caption-text">Os Clássicos de Jack</span>
+                    </div>
+
+                    <!-- Polaroid 2 -->
+                    <div class="polaroid-card" data-img="assets/books-moodboard-2.jpg"
+                        data-caption="Detalhamento das lombadas vitorianas ornamentadas, projetadas para enriquecer qualquer biblioteca particular.">
+                        <div class="polaroid-img-wrapper">
+                            <img src="assets/books-moodboard-2.jpg" alt="Lombadas detalhadas da coleção C.S. Lewis"
+                                class="polaroid-img">
+                        </div>
+                        <span class="polaroid-caption-text">Filigranas &amp; Lombadas</span>
+                    </div>
+
+                    <!-- Polaroid 3 -->
+                    <div class="polaroid-card" data-img="assets/books-moodboard-3.jpg"
+                        data-caption="As cores vibrantes e harmônicas das edições físicas dispostas em leque, celebrando a unidade das obras.">
+                        <div class="polaroid-img-wrapper">
+                            <img src="assets/books-moodboard-3.jpg" alt="Volumes de C.S. Lewis dispostos em leque"
+                                class="polaroid-img">
+                        </div>
+                        <span class="polaroid-caption-text">A Harmonia das Cores</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Section Divider -->
+            <div class="section-divider">
+                <svg width="300" height="40" viewBox="-150 -20 300 40" class="divider-flourish-svg">
+                    <use href="#center-divider-flourish" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: GALERIA DE CITAÇÕES (Wisdom Grid) -->
+        <section id="citacoes" class="quotes-section">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-label">Aforismos Célebres</span>
+                    <h2 class="section-title">Palavras que Despertam a Alma</h2>
+                    <p class="section-subtitle">Excertos das maiores defesas da fé de Lewis emoldurados com a
+                        sofisticação das edições em capa dura.</p>
+                </div>
+
+                <div class="quotes-grid">
+
+                    <!-- Quote 1 -->
+                    <article class="quote-card reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="quote-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <path d="M21 16.5A2.5 2.5 0 0 1 18.5 19H4V5h14.5A2.5 2.5 0 0 1 21 7.5v9z"></path>
+                            </svg>
+                        </div>
+                        <blockquote class="quote-text">
+                            "Acredito no cristianismo como acredito que o sol nasceu: não apenas porque o vejo, mas
+                            porque por meio dele eu vejo tudo o mais."
+                        </blockquote>
+                        <cite class="quote-author">&mdash; C.S. Lewis, <span class="quote-source">Is Theology
+                                Poetry?</span></cite>
+                        <span class="quote-topic">Fé &amp; Razão</span>
+                        <div class="quote-card-hover-context">
+                            <p>Proferida perante o Socratic Club de Oxford em 1944, essa frase ilustra que a revelação
+                                cristã não é uma fé cega, mas o lens iluminador que confere coerência e sentido a toda a
+                                realidade lógica.</p>
+                        </div>
+                    </article>
+
+                    <!-- Quote 2 -->
+                    <article class="quote-card reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="quote-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <line x1="12" y1="2" x2="12" y2="22"></line>
+                                <line x1="6" y1="8" x2="18" y2="8"></line>
+                            </svg>
+                        </div>
+                        <blockquote class="quote-text">
+                            "A verdadeira humildade não consiste em pensar menos de si mesmo, mas em pensar menos em si
+                            mesmo."
+                        </blockquote>
+                        <cite class="quote-author">&mdash; C.S. Lewis, <span class="quote-source">Cristianismo Puro e
+                                Simples</span></cite>
+                        <span class="quote-topic">Humildade</span>
+                        <div class="quote-card-hover-context">
+                            <p>No seu ensaio sobre o orgulho (o vício supremo da alma), Lewis argumenta que o humilde
+                                não é alguém que finge ser intelectualmente inferior, mas alguém livre do foco em si
+                                próprio.</p>
+                        </div>
+                    </article>
+
+                    <!-- Quote 3 -->
+                    <article class="quote-card reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="quote-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <circle cx="12" cy="12" r="5"></circle>
+                                <line x1="12" y1="1" x2="12" y2="3"></line>
+                                <line x1="12" y1="21" x2="12" y2="23"></line>
+                            </svg>
+                        </div>
+                        <blockquote class="quote-text">
+                            "Se eu encontrar em mim um desejo que nenhuma experiência neste mundo possa satisfazer, a
+                            explicação mais provável é de que fui feito para um outro mundo."
+                        </blockquote>
+                        <cite class="quote-author">&mdash; C.S. Lewis, <span class="quote-source">Cristianismo Puro e
+                                Simples</span></cite>
+                        <span class="quote-topic">O Desejo</span>
+                        <div class="quote-card-hover-context">
+                            <p>Esse é o clássico 'argumento do desejo' de Lewis, defendendo que a incompletude das
+                                conquistas e aspirações terrenas aponta racionalmente para a eternidade e para Deus.</p>
+                        </div>
+                    </article>
+
+                    <!-- Quote 4 -->
+                    <article class="quote-card reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="quote-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                </path>
+                            </svg>
+                        </div>
+                        <blockquote class="quote-text">
+                            "Amar, de qualquer forma, é ser vulnerável. Ame qualquer coisa e seu coração certamente será
+                            espremido e possivelmente quebrado."
+                        </blockquote>
+                        <cite class="quote-author">&mdash; C.S. Lewis, <span class="quote-source">Os Quatro
+                                Amores</span></cite>
+                        <span class="quote-topic">O Amor</span>
+                        <div class="quote-card-hover-context">
+                            <p>Lewis adverte contra a tentação de evitar a dor fechando o coração. O único lugar seguro
+                                contra os riscos e dores do amor é o inferno. Amar de verdade exige vulnerabilidade.</p>
+                        </div>
+                    </article>
+
+                    <!-- Quote 5 -->
+                    <article class="quote-card reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="quote-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <blockquote class="quote-text">
+                            "A amizade nasce naquele momento em que uma pessoa diz a outra: 'O quê! Você também? Eu
+                            pensei que era o único.'"
+                        </blockquote>
+                        <cite class="quote-author">&mdash; C.S. Lewis, <span class="quote-source">Os Quatro
+                                Amores</span></cite>
+                        <span class="quote-topic">Amizade</span>
+                        <div class="quote-card-hover-context">
+                            <p>Para Lewis, ao contrário do amor romântico, a amizade pura nasce da percepção
+                                compartilhada de uma mesma verdade ou busca que a maioria das pessoas ignora.</p>
+                        </div>
+                    </article>
+
+                    <!-- Quote 6 -->
+                    <article class="quote-card reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="quote-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <path d="M12 2c0 0-4 4.5-4 8.5s3.5 6.5 4 6.5 4-2.5 4-6.5S12 2 12 2z"></path>
+                            </svg>
+                        </div>
+                        <blockquote class="quote-text">
+                            "O homem não pode conceber um valor inteiramente novo, assim como não pode criar uma nova
+                            cor primária no espectro luminoso."
+                        </blockquote>
+                        <cite class="quote-author">&mdash; C.S. Lewis, <span class="quote-source">A Abolição do
+                                Homem</span></cite>
+                        <span class="quote-topic">Verdade Moral</span>
+                        <div class="quote-card-hover-context">
+                            <p>Retirado de sua análise da ética, este trecho ilustra a tese de Lewis de que a lei moral
+                                humana universal (o Tao) é objetiva e indelével da estrutura racional do ser.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+            <!-- Section Divider -->
+            <div class="section-divider">
+                <svg width="300" height="40" viewBox="-150 -20 300 40" class="divider-flourish-svg">
+                    <use href="#center-divider-flourish" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 6: DESTAQUE DE IMPACTO -->
+        <section id="impacto" class="impact-section">
+            <!-- Victorian Corner Ornaments (HTML styled corners with SVG sprite) -->
+            <div class="frame-corner top-left" style="color: var(--secondary);"><svg>
+                    <use href="#corner-flourish" />
+                </svg></div>
+            <div class="frame-corner top-right" style="color: var(--secondary);"><svg>
+                    <use href="#corner-flourish" />
+                </svg></div>
+
+            <div class="container impact-container">
+                <div class="impact-content reveal-on-scroll">
+                    <span class="impact-callout">Seu Legado Continua</span>
+                    <h2 class="impact-title">Um Filósofo para Todas as Eras</h2>
+                    <p class="impact-desc">Mais de sete décadas após a publicação de suas principais obras, os escritos
+                        de Lewis continuam a desafiar intelectos, consolar almas e cativar corações. Sua virtude incomum
+                        era traduzir teologias profundas em fábulas encantadoras e argumentos acessíveis ao homem
+                        moderno.</p>
+
+                    <div class="impact-stats">
+                        <div class="stat-item">
+                            <!-- Circular Gold Victorian Frame around statistic -->
+                            <div class="stat-circle-frame">
+                                <span class="stat-number">200M+</span>
+                            </div>
+                            <span class="stat-label">CÓPIAS VENDIDAS</span>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-circle-frame">
+                                <span class="stat-number">47+</span>
+                            </div>
+                            <span class="stat-label">IDIOMAS TRADUZIDOS</span>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-circle-frame">
+                                <span class="stat-number">Tríplice</span>
+                            </div>
+                            <span class="stat-label">INFLUÊNCIA: FÉ, ACADEMIA &amp; ARTE</span>
+                        </div>
+                    </div>
+
+                    <div class="impact-actions">
+                        <a href="#livros" class="btn btn-primary btn-gold">EXPLORAR OBRAS</a>
+                        <a href="#depoimentos" class="btn btn-secondary btn-outline-white">VER RECEPÇÃO</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Section Divider -->
+            <div class="section-divider">
+                <svg width="300" height="40" viewBox="-150 -20 300 40" class="divider-flourish-svg"
+                    style="color: var(--secondary);">
+                    <use href="#center-divider-flourish" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 7: DEPOIMENTOS -->
+        <section id="depoimentos" class="testimonials-section">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-label">Opinião Crítica</span>
+                    <h2 class="section-title">A Recepção de Seu Legado</h2>
+                    <p class="section-subtitle">O impacto atemporal de suas ideias sob a análise de acadêmicos, leitores
+                        e buscadores espirituais.</p>
+                </div>
+
+                <div class="testimonials-grid">
+
+                    <!-- Card 1 -->
+                    <article class="testimonial-card reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="testimonial-stars" aria-label="Avaliação: 5 estrelas">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                        </div>
+                        <p class="testimonial-text">"A leitura de 'Cristianismo Puro e Simples' mudou por completo a
+                            minha visão sobre a conciliação entre fé e intelecto. C.S. Lewis apresenta raciocínios
+                            brilhantes de forma acessível e transparente."</p>
+                        <div class="testimonial-user">
+                            <!-- Circular Ornate frame around initials -->
+                            <div class="user-avatar-frame">
+                                <div class="user-avatar">AV</div>
+                            </div>
+                            <div class="user-info">
+                                <h4 class="user-name">Ana M. Vasconcelos</h4>
+                                <span class="user-role">Professora de Literatura</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="testimonial-card reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="testimonial-stars" aria-label="Avaliação: 5 estrelas">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                        </div>
+                        <p class="testimonial-text">"Como cético convicto, encontrei na leitura de 'O Problema do
+                            Sofrimento' um autor que aceita debater com honestidade os dilemas da vida. C.S. Lewis não
+                            oferece saídas simplórias para a tragédia da dor."</p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar-frame">
+                                <div class="user-avatar">FM</div>
+                            </div>
+                            <div class="user-info">
+                                <h4 class="user-name">Felipe R. Mendes</h4>
+                                <span class="user-role">Doutorando em Filosofia</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="testimonial-card reveal-on-scroll">
+                        <div class="card-corner top-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner top-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-left"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+                        <div class="card-corner bottom-right"><svg>
+                                <use href="#corner-flourish" />
+                            </svg></div>
+
+                        <div class="testimonial-stars" aria-label="Avaliação: 5 estrelas">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                        </div>
+                        <p class="testimonial-text">"As Crônicas de Nárnia me marcaram na infância, mas relê-las na fase
+                            adulta me fez ver a grandiosidade espiritual do autor. Suas metáforas são autênticas obras
+                            de arte literárias."</p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar-frame">
+                                <div class="user-avatar">MS</div>
+                            </div>
+                            <div class="user-info">
+                                <h4 class="user-name">Mariana S. Silva</h4>
+                                <span class="user-role">Designer Gráfico &amp; Ilustradora</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SEÇÃO 8: RODAPÉ & NEWSLETTER -->
+    <footer class="main-footer" id="contato">
+        <!-- Footer Ornate Border Line -->
+        <div class="footer-top-ornament">
+            <svg width="300" height="40" viewBox="-150 -20 300 40" class="divider-flourish-svg"
+                style="color: var(--secondary);">
+                <use href="#center-divider-flourish" />
+            </svg>
+        </div>
+
+        <div class="footer-top">
+            <div class="container footer-container-grid">
+
+                <!-- Logo & Brand Description -->
+                <div class="footer-brand-info">
+                    <a href="#inicio" class="logo footer-logo">
+                        <span class="logo-serif">C. S. LEWIS</span>
+                        <span class="logo-separator">|</span>
+                        <span class="logo-sans">COLEÇÃO</span>
+                    </a>
+                    <p class="footer-brand-desc">Celebrando a convergência entre apologética clássica, estética de luxo
+                        e literatura. Um projeto em português inspirado diretamente nas ricas capas físicas e arabescos
+                        vitorianos.</p>
+
+                    <!-- Social Links -->
+                    <div class="footer-socials">
+                        <a href="mailto:info@cslewisestate.org" aria-label="E-mail de contato oficial"
+                            title="E-mail de contato oficial">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </a>
+                        <a href="https://www.cslewis.com" target="_blank" rel="noopener"
+                            aria-label="Website Oficial C.S. Lewis" title="Website Oficial C.S. Lewis">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://pt.wikipedia.org/wiki/C._S._Lewis" target="_blank" rel="noopener"
+                            aria-label="Artigo da Wikipédia sobre C.S. Lewis"
+                            title="Artigo da Wikipédia sobre C.S. Lewis">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Quick Links -->
+                <div class="footer-links-col">
+                    <h4 class="footer-col-title">Navegação</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#categorias">Gêneros e Obras</a></li>
+                        <li><a href="#o-autor">Biografia do Autor</a></li>
+                        <li><a href="#livros">Vitrine de Obras</a></li>
+                        <li><a href="#galeria">Galeria Real</a></li>
+                        <li><a href="#citacoes">Citações Clássicas</a></li>
+                        <li><a href="#impacto">Estatísticas &amp; Legado</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Form Section -->
+                <div class="footer-newsletter">
+                    <h4 class="footer-col-title">Mantenha-se Conectado</h4>
+                    <p class="newsletter-desc">Cadastre-se para receber ensaios literários selecionados, aforismos e
+                        atualizações sobre novas edições da coleção de C. S. Lewis.</p>
+
+                    <form id="newsletter-form" class="newsletter-form" novalidate>
+                        <div class="form-group vitorian-form-group">
+                            <input type="email" id="newsletter-email" class="newsletter-input"
+                                placeholder="Seu endereço de e-mail" required aria-required="true">
+                            <button type="submit" class="newsletter-submit-btn">Inscrever-se</button>
+                        </div>
+                        <div class="feedback-msg" id="newsletter-feedback" role="alert"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p class="copyright">&copy; 2026 C.S. Lewis Coleção (Portfólio). Todos os direitos reservados. Fotos e
+                    Capas inspiradas nas edições da editora Thomas Nelson Brasil.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Políticas de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Markup -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-label="Visualizador de imagem ampliada" aria-hidden="true">
+        <button id="lightbox-close" class="lightbox-close" aria-label="Fechar visualizador">&times;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" class="lightbox-img" src="" alt="">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

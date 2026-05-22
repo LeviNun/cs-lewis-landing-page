@@ -1,0 +1,7 @@
+# Ignorar imagens de teste/temporárias na raiz do projeto
+/*.jpg
+/*.png
+
+# Configurações locais / cache se aplicável
+.DS_Store
+Thumbs.db
